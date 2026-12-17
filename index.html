@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indocs Media — Wedding, Ad Shoots &amp; YouTube Management in Delhi</title>
+  <meta name="description" content="Indocs Media is a Delhi-based video production and creator growth agency specializing in wedding &amp; pre-wedding films, commercial ad shoots, YouTube production, and channel management." />
+  <meta name="keywords" content="Indocs Media, video production Delhi, wedding shoots Delhi, pre-wedding photography, commercial ad shoots, YouTube management agency, video editing India, Indocs Studios" />
+  <meta name="author" content="Indocs Media" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://indocsmedia.vercel.app/" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Indocs Media" />
+  <meta property="og:title" content="Indocs Media — From Script to Screen" />
+  <meta property="og:description" content="Weddings &amp; pre-weddings, high-impact commercial ad shoots, and end-to-end YouTube channel management in Delhi." />
+  <meta property="og:url" content="https://indocsmedia.vercel.app/" />
+  <meta property="og:image" content="https://indocsmedia.vercel.app/assets/logo.jpg" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Indocs Media — From Script to Screen" />
+  <meta name="twitter:description" content="Delhi-based creative production for weddings, commercial ads, and YouTube growth." />
+  <meta name="twitter:image" content="https://indocsmedia.vercel.app/assets/logo.jpg" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Indocs Media",
+      "url": "https://indocsmedia.vercel.app/",
+      "logo": "https://indocsmedia.vercel.app/assets/logo.jpg",
+      "image": "https://indocsmedia.vercel.app/assets/logo.jpg",
+      "description": "Creative video production and YouTube management agency in Delhi handling weddings, pre-weddings, commercial ad shoots, and post-production.",
+      "email": "indocsmedia@gmail.com",
+      "telephone": "+91-9910892766",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Delhi",
+        "addressCountry": "IN"
+      },
+      "areaServed": "Delhi NCR, India",
+      "sameAs": [
+        "https://www.instagram.com/indocsmedia",
+        "https://www.instagram.com/indocsstudios",
+        "https://youtube.com/@indocsmedia?si=EbnHKtr_s7I5W-fS",
+        "https://www.linkedin.com/in/indocs-media-b7029a32a"
+      ]
+    }
+  </script>
+
+  <link rel="icon" href="https://indocsmedia.vercel.app/assets/logo.png" type="image/png" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            idmBg: '#0A0A0F',
+            idmCard: '#151520',
+            idmCardHover: '#1D1D2A',
+            idmBorder: '#2A2A3A',
+            idmBlue: '#0D6EFF',
+            idmCyan: '#14B8FF',
+            idmPurple: '#7B2CFD',
+            idmPink: '#E91EAD',
+            idmOrange: '#FF9A00',
+          },
+          fontFamily: {
+            sans: ['Arial', 'Helvetica', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    ::selection {
+      background-color: #7B2CFD;
+      color: #FFFFFF;
+    }
+    body {
+      background-color: #0A0A0F;
+      color: #FFFFFF;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .grad-primary {
+      background: linear-gradient(135deg, #0D6EFF 0%, #7B2CFD 50%, #E91EAD 100%);
+    }
+    .grad-text-primary {
+      background: linear-gradient(90deg, #0D6EFF 0%, #7B2CFD 50%, #E91EAD 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .grad-text-screen {
+      background: linear-gradient(90deg, #E91EAD 0%, #FF9A00 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .grad-border-pill {
+      position: relative;
+      background: #151520;
+    }
+    .grad-border-pill::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      padding: 1.5px;
+      background: linear-gradient(135deg, #0D6EFF, #7B2CFD, #E91EAD);
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+    .card-glow:hover {
+      border-color: rgba(123, 44, 253, 0.55);
+      box-shadow: 0 12px 35px -10px rgba(123, 44, 253, 0.25);
+    }
+  </style>
+</head>
+<body class="bg-idmBg text-white antialiased overflow-x-hidden">
+
+  <!-- Header / Floating Navigation -->
+  <header class="fixed top-0 left-0 right-0 z-50 px-4 sm:px-6 lg:px-10 py-4 pointer-events-none">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      <!-- Brand Logo Pill -->
+      <a href="#hero" class="pointer-events-auto grad-border-pill flex items-center gap-3 px-4 py-2 rounded-full backdrop-blur-md bg-idmCard/85 hover:bg-idmCardHover transition shadow-lg">
+        <img onerror="this.style.display='none'" src="https://indocsmedia.vercel.app/assets/logo.png" alt="Indocs Media Logo" class="h-7 w-auto object-contain" />
+        <span class="font-bold tracking-wider text-sm uppercase hidden sm:inline">Indocs Media</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="pointer-events-auto hidden md:flex items-center gap-1 px-3 py-2 rounded-full bg-idmCard/85 border border-idmBorder backdrop-blur-md shadow-lg">
+        <a href="#services" class="px-4 py-1.5 text-sm font-medium text-gray-300 hover:text-white rounded-full hover:bg-white/5 transition">Services</a>
+        <a href="#case-study" class="px-4 py-1.5 text-sm font-medium text-gray-300 hover:text-white rounded-full hover:bg-white/5 transition">Case Study</a>
+        <a href="#about" class="px-4 py-1.5 text-sm font-medium text-gray-300 hover:text-white rounded-full hover:bg-white/5 transition">Team</a>
+        <a href="https://www.instagram.com/indocsmedia" target="_blank" rel="noopener noreferrer" class="px-4 py-1.5 text-sm font-medium text-gray-300 hover:text-white rounded-full hover:bg-white/5 transition inline-flex items-center gap-1.5">
+          <span>Work</span>
+          <i data-lucide="instagram" class="w-3.5 h-3.5 text-idmPink"></i>
+        </a>
+        <a href="#contact" class="ml-1 px-4 py-1.5 text-sm font-semibold text-white rounded-full grad-primary hover:opacity-90 transition inline-flex items-center gap-1.5">
+          <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+          <span>WhatsApp Us</span>
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="pointer-events-auto md:hidden p-2.5 rounded-full bg-idmCard/90 border border-idmBorder backdrop-blur-md text-white hover:bg-idmCardHover transition">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden pointer-events-auto md:hidden mt-3 max-w-7xl mx-auto rounded-[20px] bg-idmCard/95 border border-idmBorder backdrop-blur-xl p-5 shadow-2xl">
+      <div class="flex flex-col gap-2">
+        <a href="#services" class="mobile-nav-link px-4 py-2.5 rounded-xl text-gray-200 hover:bg-white/5 font-medium">Services</a>
+        <a href="#case-study" class="mobile-nav-link px-4 py-2.5 rounded-xl text-gray-200 hover:bg-white/5 font-medium">The Ane Clips (Case Study)</a>
+        <a href="#about" class="mobile-nav-link px-4 py-2.5 rounded-xl text-gray-200 hover:bg-white/5 font-medium">About &amp; Team</a>
+        <a href="https://www.instagram.com/indocsmedia" target="_blank" rel="noopener noreferrer" class="mobile-nav-link px-4 py-2.5 rounded-xl text-gray-200 hover:bg-white/5 font-medium flex items-center justify-between">
+          <span>Work on Instagram</span>
+          <i data-lucide="external-link" class="w-4 h-4 text-idmPink"></i>
+        </a>
+        <a href="#contact" class="mobile-nav-link mt-2 px-4 py-3 rounded-xl grad-primary text-center font-bold text-white">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-[92vh] flex items-center justify-center overflow-hidden pt-24 pb-16 px-4 sm:px-6">
+      <!-- Background Video -->
+      <video autoplay muted loop playsinline poster="https://res.cloudinary.com/dsi8rmtfp/image/upload/v1770794909/service-poster_vsufyo.webp" class="absolute inset-0 w-full h-full object-cover opacity-40 pointer-events-none">
+        <source src="https://res.cloudinary.com/dsi8rmtfp/video/upload/v1770794894/header-2-compressed_bipsfv.mp4" type="video/mp4" />
+      </video>
+      <!-- Dark Vignette & Gradient Overlay -->
+      <div class="absolute inset-0 bg-gradient-to-b from-idmBg/80 via-idmBg/65 to-idmBg pointer-events-none"></div>
+      <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[540px] h-[540px] rounded-full bg-idmPurple/20 blur-[140px] pointer-events-none"></div>
+
+      <div class="relative z-10 max-w-4xl mx-auto text-center">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-idmCard/80 border border-idmBorder backdrop-blur-md text-xs sm:text-sm font-medium text-gray-300 mb-6">
+          <span class="w-2 h-2 rounded-full bg-idmPink animate-pulse"></span>
+          <span>Delhi-Based Creative Production &amp; Creator Growth</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight leading-[1.08] uppercase mb-6">
+          FROM SCRIPT TO <span class="grad-text-screen">SCREEN</span>
+        </h1>
+
+        <p class="text-base sm:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed mb-10">
+          Crafting high-impact stories through professional production and visual excellence—for weddings, commercial ads, and YouTube creators.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-full grad-primary font-bold text-white tracking-wide hover:opacity-90 transition shadow-lg shadow-idmPurple/25 inline-flex items-center justify-center gap-2">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Chat on WhatsApp</span>
+          </a>
+          <a href="https://www.instagram.com/indocsmedia" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-full bg-idmCard/90 border border-idmBorder hover:bg-idmCardHover font-bold text-white tracking-wide transition inline-flex items-center justify-center gap-2.5">
+            <i data-lucide="instagram" class="w-4 h-4 text-idmPink"></i>
+            <span>View Work on Instagram</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 text-gray-400"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Services Section -->
+    <section id="services" class="py-20 px-4 sm:px-6 lg:px-10 max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-idmCyan mb-2">What We Do</p>
+          <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight">
+            OUR CORE <span class="grad-text-primary">SERVICES</span>
+          </h2>
+        </div>
+        <p class="text-gray-400 max-w-md text-sm sm:text-base">
+          Streamlined, end-to-end production built to deliver crisp visuals without unnecessary overhead.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Service 1 -->
+        <article class="rounded-[20px] bg-idmCard border border-idmBorder p-7 sm:p-8 card-glow transition duration-300">
+          <div class="w-12 h-12 rounded-2xl bg-idmPink/15 border border-idmPink/30 flex items-center justify-center mb-6">
+            <i data-lucide="heart" class="w-6 h-6 text-idmPink"></i>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold mb-3"><a href="wedding-films-delhi.html" class="hover:text-idmPink transition inline-flex items-center gap-2"><span>Weddings &amp; Pre-Weddings</span><i data-lucide="arrow-up-right" class="w-4 h-4 text-idmPink"></i></a></h3>
+          <p class="text-gray-400 leading-relaxed text-sm sm:text-base">
+            Cinematic wedding films, pre-wedding shoots, and emotional storytelling edits crafted to preserve every candid moment with timeless color and sound.
+          </p>
+        </article>
+
+        <!-- Service 2 -->
+        <article class="rounded-[20px] bg-idmCard border border-idmBorder p-7 sm:p-8 card-glow transition duration-300">
+          <div class="w-12 h-12 rounded-2xl bg-idmBlue/15 border border-idmBlue/30 flex items-center justify-center mb-6">
+            <i data-lucide="clapperboard" class="w-6 h-6 text-idmBlue"></i>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold mb-3"><a href="ad-shoots-delhi.html" class="hover:text-idmBlue transition inline-flex items-center gap-2"><span>Ads Shoots &amp; Production</span><i data-lucide="arrow-up-right" class="w-4 h-4 text-idmBlue"></i></a></h3>
+          <p class="text-gray-400 leading-relaxed text-sm sm:text-base">
+            High-impact commercial advertisements, product films, and brand campaigns engineered to grab attention and convert viewers into customers.
+          </p>
+        </article>
+
+        <!-- Service 3 -->
+        <article class="rounded-[20px] bg-idmCard border border-idmBorder p-7 sm:p-8 card-glow transition duration-300">
+          <div class="w-12 h-12 rounded-2xl bg-idmOrange/15 border border-idmOrange/30 flex items-center justify-center mb-6">
+            <i data-lucide="youtube" class="w-6 h-6 text-idmOrange"></i>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold mb-3"><a href="youtube-management.html" class="hover:text-idmOrange transition inline-flex items-center gap-2"><span>YouTube Shoots &amp; Management</span><i data-lucide="arrow-up-right" class="w-4 h-4 text-idmOrange"></i></a></h3>
+          <p class="text-gray-400 leading-relaxed text-sm sm:text-base">
+            Full-stack creator &amp; podcast production—studio shoots, retention-focused editing, packaging, and channel management for consistent audience growth.
+          </p>
+        </article>
+
+        <!-- Service 4 -->
+        <article class="rounded-[20px] bg-idmCard border border-idmBorder p-7 sm:p-8 card-glow transition duration-300">
+          <div class="w-12 h-12 rounded-2xl bg-idmPurple/15 border border-idmPurple/30 flex items-center justify-center mb-6">
+            <i data-lucide="scissors" class="w-6 h-6 text-idmPurple"></i>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold mb-3">Pre &amp; Post Production</h3>
+          <p class="text-gray-400 leading-relaxed text-sm sm:text-base">
+            Handling the complete lifecycle from scripting and on-set direction to seamless editing, motion graphics, and cinematic color grading.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Live Case Study: The Ane Clips -->
+    <section id="case-study" class="py-12 px-4 sm:px-6 lg:px-10 max-w-7xl mx-auto">
+      <div class="rounded-[20px] bg-idmCard border border-idmBorder p-7 sm:p-10 relative overflow-hidden">
+        <div class="absolute -left-24 -bottom-24 w-72 h-72 rounded-full bg-idmBlue/15 blur-[100px] pointer-events-none"></div>
+
+        <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-8">
+          <div>
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-idmOrange mb-2">
+              <i data-lucide="trending-up" class="w-4 h-4"></i>
+              <span>Managed By Indocs Media • Live Stats</span>
+            </div>
+            <h2 class="text-2xl sm:text-4xl font-black uppercase tracking-tight">
+              THE ANE <span class="grad-text-primary">CLIPS</span>
+            </h2>
+            <p class="text-gray-400 text-sm sm:text-base mt-2 max-w-2xl">
+              End-to-end YouTube channel &amp; Instagram management—from content packaging and editing to consistent multi-platform growth for a newly launched creator brand.
+            </p>
+          </div>
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-idmBg border border-idmBorder text-xs font-semibold text-gray-300 shrink-0 self-start lg:self-center">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Active YouTube &amp; Instagram Client</span>
+          </div>
+        </div>
+
+        <div class="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="rounded-2xl bg-idmBg/80 border border-idmBorder p-5">
+            <div class="flex items-center justify-between text-gray-400 text-xs uppercase tracking-wider font-bold mb-2">
+              <span>YouTube Subscribers</span>
+              <i data-lucide="youtube" class="w-4 h-4 text-idmOrange"></i>
+            </div>
+            <p class="text-3xl font-black text-white">1K+</p>
+            <p class="text-xs text-gray-400 mt-1">New &amp; fast-growing channel</p>
+          </div>
+
+          <div class="rounded-2xl bg-idmBg/80 border border-idmBorder p-5">
+            <div class="flex items-center justify-between text-gray-400 text-xs uppercase tracking-wider font-bold mb-2">
+              <span>Lifetime Views</span>
+              <i data-lucide="eye" class="w-4 h-4 text-idmCyan"></i>
+            </div>
+            <p class="text-3xl font-black grad-text-primary">674,579</p>
+            <p class="text-xs text-gray-400 mt-1">Total YouTube channel reach</p>
+          </div>
+
+          <div class="rounded-2xl bg-idmBg/80 border border-idmBorder p-5">
+            <div class="flex items-center justify-between text-gray-400 text-xs uppercase tracking-wider font-bold mb-2">
+              <span>Monthly Views</span>
+              <i data-lucide="bar-chart-3" class="w-4 h-4 text-idmPurple"></i>
+            </div>
+            <p class="text-3xl font-black text-white">10K+</p>
+            <p class="text-xs text-gray-400 mt-1">Consistent monthly traction</p>
+          </div>
+
+          <div class="rounded-2xl bg-idmBg/80 border border-idmBorder p-5">
+            <div class="flex items-center justify-between text-gray-400 text-xs uppercase tracking-wider font-bold mb-2">
+              <span>Instagram Views</span>
+              <i data-lucide="instagram" class="w-4 h-4 text-idmPink"></i>
+            </div>
+            <p class="text-3xl font-black grad-text-screen">6K+</p>
+            <p class="text-xs text-gray-400 mt-1">Managed by Indocs Media</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Instagram Portfolio Banner (Replaces heavy /portfolio page) -->
+    <section id="work" class="py-10 px-4 sm:px-6 lg:px-10 max-w-7xl mx-auto">
+      <div class="relative overflow-hidden rounded-[20px] bg-idmCard border border-idmBorder p-8 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+        <div class="absolute -right-24 -top-24 w-72 h-72 rounded-full bg-idmPink/15 blur-[90px] pointer-events-none"></div>
+        <div class="relative z-10 max-w-2xl">
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-idmPink mb-3">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+            <span>Live Portfolio</span>
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-black uppercase tracking-tight mb-3">
+            ALL OUR LATEST WORK LIVES ON <span class="grad-text-screen">INSTAGRAM</span>
+          </h2>
+          <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+            No slow pages or outdated showreels—explore our freshest ad shoots, wedding highlights, YouTube cuts, and behind-the-scenes reels directly on <span class="text-white font-semibold">@indocsmedia</span>.
+          </p>
+        </div>
+        <div class="relative z-10 shrink-0 w-full lg:w-auto">
+          <a href="https://www.instagram.com/indocsmedia" target="_blank" rel="noopener noreferrer" class="w-full lg:w-auto px-8 py-4 rounded-full grad-primary font-bold text-white inline-flex items-center justify-center gap-3 hover:opacity-90 transition shadow-lg shadow-idmPink/20">
+            <i data-lucide="instagram" class="w-5 h-5"></i>
+            <span>Explore @indocsmedia</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Team Section -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-10 max-w-7xl mx-auto">
+      <div class="max-w-3xl mb-12">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-idmPurple mb-2">Who We Are</p>
+        <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight mb-4">
+          THE MINDS BEHIND <span class="grad-text-primary">INDOCS MEDIA</span>
+        </h2>
+        <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+          A dynamic collective of directors, editors, and creators in Delhi—merging youth-led energy with professional production standards, backed by our original storytelling arm <a href="https://www.instagram.com/indocsstudios" target="_blank" rel="noopener noreferrer" class="text-white underline decoration-idmPurple underline-offset-4 hover:text-idmPink transition">Indocs Studios</a>.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="rounded-[20px] bg-idmCard border border-idmBorder p-6 card-glow transition">
+          <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-idmCyan bg-idmCyan/10 px-3 py-1 rounded-full mb-4">Direction</span>
+          <h3 class="text-xl font-bold mb-1">Devansh Rajput</h3>
+          <p class="text-sm text-gray-400">Director &amp; Pre-Production</p>
+        </div>
+
+        <div class="rounded-[20px] bg-idmCard border border-idmBorder p-6 card-glow transition">
+          <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-idmOrange bg-idmOrange/10 px-3 py-1 rounded-full mb-4">Finance</span>
+          <h3 class="text-xl font-bold mb-1">Mithilesh Shende</h3>
+          <p class="text-sm text-gray-400">Finance &amp; Client Management</p>
+        </div>
+
+        <div class="rounded-[20px] bg-idmCard border border-idmBorder p-6 card-glow transition">
+          <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-idmPurple bg-idmPurple/10 px-3 py-1 rounded-full mb-4">Post-Production</span>
+          <h3 class="text-xl font-bold mb-1">Anshu Yaduvanshi</h3>
+          <p class="text-sm text-gray-400">Post-Production &amp; Editing</p>
+        </div>
+
+        <div class="rounded-[20px] bg-idmCard border border-idmBorder p-6 card-glow transition">
+          <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-idmPink bg-idmPink/10 px-3 py-1 rounded-full mb-4">Art Direction</span>
+          <h3 class="text-xl font-bold mb-1">Monal Rajput</h3>
+          <p class="text-sm text-gray-400">Art Director &amp; Creative Visuals</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WhatsApp-First Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-10 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Info Column -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-idmPink mb-2">Fastest Response</p>
+            <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight mb-4">
+              BOOK ON <span class="grad-text-primary">WHATSAPP</span>
+            </h2>
+            <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+              Skip long forms—message us directly on WhatsApp for quick quotes, shoot availability, or YouTube channel management.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <!-- Primary WhatsApp Card -->
+            <div class="p-5 rounded-[20px] bg-idmCard border border-emerald-500/40 shadow-lg shadow-emerald-500/5">
+              <div class="flex items-center gap-3 mb-3">
+                <div class="w-10 h-10 rounded-xl bg-emerald-500/15 flex items-center justify-center shrink-0">
+                  <i data-lucide="message-circle" class="w-5 h-5 text-emerald-400"></i>
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-emerald-400 font-bold">Preferred: WhatsApp / Call</p>
+                  <p class="text-xs text-gray-400">Instant team response</p>
+                </div>
+              </div>
+              <div class="flex flex-col gap-2">
+                <a href="https://wa.me/919910892766" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-4 py-2.5 rounded-xl bg-idmBg border border-idmBorder hover:border-emerald-400/60 transition text-sm font-semibold">
+                  <span>+91 9910892766 (Primary)</span>
+                  <i data-lucide="arrow-up-right" class="w-4 h-4 text-emerald-400"></i>
+                </a>
+                <div class="grid grid-cols-2 gap-2">
+                  <a href="https://wa.me/919310895844" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-3 py-2 rounded-xl bg-idmBg border border-idmBorder hover:border-emerald-400/60 transition text-xs sm:text-sm font-medium">
+                    <span>9310895844</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5 text-gray-400"></i>
+                  </a>
+                  <a href="https://wa.me/917972929641" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-3 py-2 rounded-xl bg-idmBg border border-idmBorder hover:border-emerald-400/60 transition text-xs sm:text-sm font-medium">
+                    <span>7972929641</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5 text-gray-400"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Secondary Email Card -->
+            <a href="mailto:indocsmedia@gmail.com" class="flex items-center gap-4 p-4 rounded-[20px] bg-idmCard border border-idmBorder hover:bg-idmCardHover transition">
+              <div class="w-11 h-11 rounded-xl bg-idmBlue/15 flex items-center justify-center shrink-0">
+                <i data-lucide="mail" class="w-5 h-5 text-idmBlue"></i>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-gray-400 font-bold">Official Email</p>
+                <p class="text-sm sm:text-base font-semibold text-white">indocsmedia@gmail.com</p>
+              </div>
+            </a>
+
+            <div class="flex items-center gap-4 p-4 rounded-[20px] bg-idmCard border border-idmBorder">
+              <div class="w-11 h-11 rounded-xl bg-idmPurple/15 flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5 text-idmPurple"></i>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-gray-400 font-bold">Workspace</p>
+                <p class="text-sm sm:text-base font-semibold text-white">Delhi, India</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Quick WhatsApp Message Builder -->
+        <div class="lg:col-span-7 rounded-[20px] bg-idmCard border border-idmBorder p-6 sm:p-8 shadow-2xl">
+          <div class="flex items-center justify-between gap-4 mb-6">
+            <h3 class="text-xl sm:text-2xl font-bold uppercase tracking-tight">Quick WhatsApp Brief</h3>
+            <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300">Direct WhatsApp</span>
+          </div>
+
+          <form id="whatsappForm" class="space-y-5" novalidate>
+            <!-- Category Pills -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2.5">What Do You Need?</label>
+              <div id="categoryPills" class="flex flex-wrap gap-2">
+                <button type="button" data-category="Weddings &amp; Pre-Wedding" class="cat-pill active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition grad-primary border-transparent text-white">Weddings &amp; Pre-Wedding</button>
+                <button type="button" data-category="Ads Shoot" class="cat-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-idmBorder bg-idmBg/60 text-gray-300 hover:text-white hover:border-gray-500 transition">Ads Shoot</button>
+                <button type="button" data-category="YouTube Shoot &amp; Management" class="cat-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-idmBorder bg-idmBg/60 text-gray-300 hover:text-white hover:border-gray-500 transition">YouTube Shoot &amp; Mgmt</button>
+                <button type="button" data-category="Editing &amp; Post" class="cat-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-idmBorder bg-idmBg/60 text-gray-300 hover:text-white hover:border-gray-500 transition">Editing &amp; Post</button>
+                <button type="button" data-category="Other" class="cat-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-idmBorder bg-idmBg/60 text-gray-300 hover:text-white hover:border-gray-500 transition">Other</button>
+              </div>
+              <input type="hidden" id="selectedCategory" name="category" value="Weddings &amp; Pre-Wedding" />
+            </div>
+
+            <div>
+              <label for="clientName" class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Your Name (Optional)</label>
+              <input id="clientName" type="text" placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl bg-idmBg border border-idmBorder text-white placeholder-gray-500 focus:outline-none focus:border-idmPurple transition text-sm" />
+            </div>
+
+            <div>
+              <label for="projectNote" class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Shoot Date / Project Idea (Optional)</label>
+              <textarea id="projectNote" rows="3" placeholder="e.g. Need a brand ad shoot next week in Delhi, or looking for monthly YouTube management..." class="w-full px-4 py-3 rounded-xl bg-idmBg border border-idmBorder text-white placeholder-gray-500 focus:outline-none focus:border-idmPurple transition text-sm resize-none"></textarea>
+            </div>
+
+            <!-- Live Message Preview -->
+            <div class="rounded-xl bg-idmBg/80 border border-idmBorder p-4">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-1.5">WhatsApp Message Preview</p>
+              <p id="waPreviewText" class="text-xs sm:text-sm text-gray-200 leading-relaxed"></p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+              <a id="waSendLink" href="https://wa.me/919910892766" target="_blank" rel="noopener noreferrer" class="flex-1 py-4 px-6 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold uppercase tracking-wider text-sm transition shadow-lg shadow-emerald-500/20 inline-flex items-center justify-center gap-2">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>Start WhatsApp Chat</span>
+              </a>
+              <a id="emailFallbackLink" href="mailto:indocsmedia@gmail.com" class="py-4 px-6 rounded-full bg-idmBg border border-idmBorder hover:border-gray-500 text-white font-semibold text-sm transition inline-flex items-center justify-center gap-2">
+                <i data-lucide="mail" class="w-4 h-4 text-idmBlue"></i>
+                <span>Email Instead</span>
+              </a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-black border-t border-idmBorder/70 py-14 px-4 sm:px-6 lg:px-10">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-idmBorder/60">
+      <!-- Brand -->
+      <div class="space-y-4">
+        <img onerror="this.style.display='none'" src="https://indocsmedia.vercel.app/assets/logo.png" alt="Indocs Media" class="h-10 w-auto object-contain" />
+        <p class="text-sm text-gray-400 leading-relaxed">
+          Defining Your Brand with Professional Shoots and Bold Storytelling.
+        </p>
+      </div>
+
+      <!-- Services Quick List -->
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">What We Can Do</h4>
+        <ul class="space-y-2 text-sm text-gray-400">
+          <li>Weddings &amp; Pre-Weddings</li>
+          <li>Ad Films (Shoot &amp; Edit)</li>
+          <li>YouTube &amp; Podcast Shoots</li>
+          <li>Post-Production &amp; Color Grading</li>
+          <li>End-to-End Channel Management</li>
+        </ul>
+      </div>
+
+      <!-- Our Ecosystem -->
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Our Ecosystem</h4>
+        <div class="space-y-3">
+          <a href="https://www.instagram.com/indocsmedia" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-sm text-gray-300 hover:text-white transition">
+            <img onerror="this.style.display='none'" src="https://indocsmedia.vercel.app/assets/indocsmedia.png" alt="Indocs Media Icon" class="w-7 h-7 rounded-lg object-contain bg-idmCard p-1 border border-idmBorder" />
+            <span>Indocs Media</span>
+          </a>
+          <a href="https://www.instagram.com/indocsstudios" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-sm text-gray-300 hover:text-white transition">
+            <img onerror="this.style.display='none'" src="https://indocsmedia.vercel.app/assets/indocsstudios.png" alt="Indocs Studios Icon" class="w-7 h-7 rounded-lg object-contain bg-idmCard p-1 border border-idmBorder" />
+            <span>Indocs Studios</span>
+          </a>
+          <div class="flex items-center gap-3 text-sm text-gray-300">
+            <img onerror="this.style.display='none'" src="https://indocsmedia.vercel.app/assets/indocspublication.png" alt="Indocs Publication Icon" class="w-7 h-7 rounded-lg object-contain bg-idmCard p-1 border border-idmBorder" />
+            <span>Indocs Publication</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Connect -->
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Connect</h4>
+        <div class="flex flex-wrap gap-2.5">
+          <a href="https://wa.me/919910892766" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="p-2.5 rounded-xl bg-idmCard border border-idmBorder hover:border-emerald-400 text-gray-300 hover:text-white transition">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+          </a>
+          <a href="https://www.instagram.com/indocsmedia" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="p-2.5 rounded-xl bg-idmCard border border-idmBorder hover:border-idmPink text-gray-300 hover:text-white transition">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+          </a>
+          <a href="https://youtube.com/@indocsmedia?si=EbnHKtr_s7I5W-fS" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="p-2.5 rounded-xl bg-idmCard border border-idmBorder hover:border-idmOrange text-gray-300 hover:text-white transition">
+            <i data-lucide="youtube" class="w-4 h-4"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/indocs-media-b7029a32a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="p-2.5 rounded-xl bg-idmCard border border-idmBorder hover:border-idmBlue text-gray-300 hover:text-white transition">
+            <i data-lucide="linkedin" class="w-4 h-4"></i>
+          </a>
+        </div>
+        <p class="mt-4 text-xs text-gray-500">+91 9910892766 • indocsmedia@gmail.com</p>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
+      <p>&copy; 2023–2026 Indocs Media. All rights reserved.</p>
+      <p>From Script to Screen</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+
+      // Mobile menu toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        mobileNavLinks.forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+          });
+        });
+      }
+
+      // WhatsApp Brief Builder
+      const pills = document.querySelectorAll('.cat-pill');
+      const selectedCategoryInput = document.getElementById('selectedCategory');
+      const clientNameInput = document.getElementById('clientName');
+      const projectNoteInput = document.getElementById('projectNote');
+      const waPreviewText = document.getElementById('waPreviewText');
+      const waSendLink = document.getElementById('waSendLink');
+      const emailFallbackLink = document.getElementById('emailFallbackLink');
+
+      const updateWhatsAppLinks = () => {
+        const category = selectedCategoryInput ? selectedCategoryInput.value : 'Weddings & Pre-Wedding';
+        const name = (clientNameInput?.value || '').trim();
+        const note = (projectNoteInput?.value || '').trim();
+
+        const parts = [`Hi Indocs Media! I'm interested in ${category}.`];
+        if (name) parts.push(`Name: ${name}.`);
+        if (note) parts.push(`Details: ${note}`);
+
+        const fullMsg = parts.join(' ');
+        if (waPreviewText) waPreviewText.textContent = fullMsg;
+
+        const encodedMsg = encodeURIComponent(fullMsg);
+        if (waSendLink) {
+          waSendLink.href = `https://wa.me/919910892766?text=${encodedMsg}`;
+        }
+        if (emailFallbackLink) {
+          const subject = encodeURIComponent(`Inquiry: ${category}`);
+          emailFallbackLink.href = `mailto:indocsmedia@gmail.com?subject=${subject}&body=${encodedMsg}`;
+        }
+      };
+
+      pills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          pills.forEach((p) => {
+            p.classList.remove('active', 'grad-primary', 'border-transparent', 'text-white');
+            p.classList.add('border-idmBorder', 'bg-idmBg/60', 'text-gray-300');
+          });
+          pill.classList.add('active', 'grad-primary', 'border-transparent', 'text-white');
+          pill.classList.remove('border-idmBorder', 'bg-idmBg/60', 'text-gray-300');
+          if (selectedCategoryInput) {
+            selectedCategoryInput.value = pill.getAttribute('data-category') || 'Other';
+          }
+          updateWhatsAppLinks();
+        });
+      });
+
+      if (clientNameInput) clientNameInput.addEventListener('input', updateWhatsAppLinks);
+      if (projectNoteInput) projectNoteInput.addEventListener('input', updateWhatsAppLinks);
+      updateWhatsAppLinks();
+    });
+  </script>
+</body>
+</html>
